@@ -1,3 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Philip Zangara</title>
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.8.1/github-markdown-dark.min.css">
+
+  <style>
+    body {
+      background: #0d1117;
+      margin: 0;
+      padding: 40px;
+    }
+
+    .markdown-body {
+      max-width: 980px;
+      margin: 0 auto;
+      background: #0d1117;
+    }
+  </style>
+</head>
+<body>
+  <article class="markdown-body">
+    
+
 <div align="center">
 
 # Philip Zangara
@@ -84,3 +111,7 @@ Cybersecurity analyst focused on security operations, threat hunting, security a
 ---
 
 Building security tools that answer real questions through automation, threat intelligence, and AI-assisted security operations. Currently seeking SOC Analyst, MDR, Threat Detection, and Security Operations opportunities.
+
+  </article>
+</body>
+</html>
